@@ -1,4 +1,4 @@
-A [[Range]] represents a block of cells.
+A [[Range]] is an [[AFNum type|Home]] that represents a block of cells.
 
 ## .width
 Returns the number of columns in this range.
