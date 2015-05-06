@@ -24,4 +24,4 @@ This function can accept either the [[Cell]] or the string representation of the
 ## .cellsInRange(Range) | .cellsInRange(String)
 Returns a collection of cells in this column within [[Range]].
 
-This function can accept either the *Range* or the string representation of the [[Range]].
+This function can accept either the [[Range]] or the string representation of the [[Range]].
