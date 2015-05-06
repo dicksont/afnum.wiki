@@ -1,4 +1,4 @@
-A cell represents the coordinates of a cell in a spreadsheet.
+A [[Cell]] represents the coordinates of a cell in a spreadsheet.
 
 ## .string
 Returns the string representation of this cell.
@@ -23,7 +23,7 @@ Returns a new [[Cell]] whose row index is greater than this cell's by *Number*
 
 OR
 
-Returns a new [Cell]] whose [[Row|row]] index is greater than this cell's by the first *Number* and whose [[Column|column]] index is greater than this cell's by the second *Number*.
+Returns a new [[Cell]] whose [[Row|row]] index is greater than this cell's by the first *Number* and whose [[Column|column]] index is greater than this cell's by the second *Number*.
 
 e.g.
 
