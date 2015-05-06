@@ -1,4 +1,4 @@
-A [[Row]] is an [[AFNum type|Home]] that represents a [[Row]] of [[Cells|Cell]].
+A [[Row]] is an [[AFNum type|Home]] that represents the coordinates of a [[Row]] of [[Cells|Cell]].
 
 ## .number
 Returns the index or number representation of this row.
