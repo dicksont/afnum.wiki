@@ -1,3 +1,5 @@
+A *Range* represents a block of cells.
+
 ## .width
 Returns the number of columns in this range.
 
@@ -38,7 +40,7 @@ Returns true if *Cell* is within range. Returns false if otherwise.
 This function can accept either the *Cell* or the string representation of the *Cell*.
 
 ## .rows
-Returns the collection of rows from this range.
+Returns the [[Collection|collection]] of rows from this range.
 
 ## .columns
 Returns the collection of columns from this range.
