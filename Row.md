@@ -1,7 +1,3 @@
-### [[AFNum|Home]]
-# Row
-
-
 ## .number
 Returns the index or number representation of this row.
 
