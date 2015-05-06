@@ -1,55 +1,35 @@
-## .width
-Returns the number of columns in this range.
-
-## .height
-Returns the number of rows in this range.
-
-## .size
-Returns the number of cells in this range.
+A cell represents the coordinates of a cell in a spreadsheet.
 
 ## .string
-Returns the string representation of this range.
+Returns the string representation of this cell.
 
-## .rightColumn
-Returns the rightmost column of this range.
+## .row
+Returns the [[Row]] object of this cell.
 
-## .leftColumn
-Returns the leftmost column of this range.
+## .column
+Returns the [[Column]] object of this cell.
 
-## .topRow
-Returns the topmost row of this range.
+## .inColumn(Column) | .inColumn(String)
+Returns **true** if this cell is within [[Column]]. Otherwise, returns **false**. This function can accept either the [[Column]] or the [[Column]] label.
 
-## .bottomRow
-Returns the bottom-most row of this range.
-
-## .hasColumn(Column) | .hasColumn(String)
-Returns true if *Column* is within this range. Returns false if otherwise.
-
-This function can accept either the *Column* or the string representation of the *Column*.
-
-## .hasRow(Row) | .hasRow(Number)
-Returns true if *Row* is within this range. Returns false if otherwise.
-
-This function can accept either the *Row* or the string representation of the *Row*.
+## .inRow(Row) | .inRow(Number)
+Returns **true** if this cell is within [[Row]]. Otherwise, returns **false**. This function can accept either the [[Row]] or the [[Row]] index.
 
 ## .hasCell(Cell) | .hasCell(String)
-Returns true if *Cell* is within range. Returns false if otherwise.
+Returns **true** if cells are equivalent. Otherwise, returns **false**. This function can accept either the [[Cell]] or the [[Cell]] label.
 
-This function can accept either the *Cell* or the string representation of the *Cell*.
+## .increment(Number) | .increment(Number, Number)
+Returns a new [[Cell]] whose row index is greater than this cell's by *Number*
 
-## .rows
-Returns the collection of rows from this range.
+OR
 
-## .columns
-Returns the collection of columns from this range.
+Returns a new [Cell]] whose [[Row|row]] index is greater than this cell's by the first *Number* and whose [[Column|column]] index is greater than this cell's by the second *Number*.
 
-## .cells
-Returns the collection of cells from this range.
+e.g.
 
-## .extend(Number, Number)
-Returns a new range with the same start, but whose end is first *Number* cells farther from the start vertically, and second *Number* cells farther from the start horizontally.
+```javascript
+this_cell.increment(1) == this_cell.increment(1,0)
+```
 
 ## .cellsInRange(Range) | .cellsInRange(String)
-Returns the cells from this range within *Range*.
-
-This function can accept either *Range* or the string representation of *Range*.
+Returns a [[Collection|collection]] of cells that is within [[Range]]. This function can accept either the [[Range]] or the string representation of the [[Range]].
